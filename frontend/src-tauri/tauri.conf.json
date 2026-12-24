@@ -1,8 +1,8 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "frontend",
+  "productName": "Stock Manager",
   "version": "0.1.0",
-  "identifier": "com.stock-manager.frontend",
+  "identifier": "com.ivm.stock-manager",
   "build": {
     "beforeDevCommand": "bun run dev",
     "devUrl": "http://localhost:1420",
@@ -12,9 +12,18 @@
   "app": {
     "windows": [
       {
-        "title": "frontend",
-        "width": 800,
-        "height": 600
+        "label": "main",
+        "title": "Stock Manager",
+        "fullscreen": false,
+        "resizable": true,
+        "maximizable": true,
+        "minimizable": true,
+        "minWidth": 800,
+        "minHeight": 600,
+        "maxHeight": 1080,
+        "maxWidth": 1920,
+        "width": 1280,
+        "height": 720
       }
     ],
     "security": {
